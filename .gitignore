@@ -1,3 +1,9 @@
+# 🔐 Cryptographic keys
+keys/
+*.pem
+*.key
+
+
 # Python cache
 __pycache__/
 *.pyc
