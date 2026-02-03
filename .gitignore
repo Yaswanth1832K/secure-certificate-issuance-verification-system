@@ -1,34 +1,25 @@
-
-keys/
-*.pem
-*.key
-.env
-*.db
-instance/
-
-
-
-# Python cache
+# Python
 __pycache__/
 *.pyc
 
-# Virtual environments
+# Virtual environment
 venv/
 env/
 
 # Environment variables
 .env
 
-# Databases
+# Database
 *.db
 instance/
 
-# Cryptographic keys
-keys/private_key.pem
-keys/public_key.pem
-keys/*.pem
-keys/*.key
+# Cryptographic material (VERY IMPORTANT)
+keys/
+*.pem
+*.key
 
+# PDFs
+*.pdf
 
 # OS files
 .DS_Store
