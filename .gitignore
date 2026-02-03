@@ -1,7 +1,11 @@
-# 🔐 Cryptographic keys
+
 keys/
 *.pem
 *.key
+.env
+*.db
+instance/
+
 
 
 # Python cache
