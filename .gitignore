@@ -15,10 +15,10 @@ instance/
 
 # Cryptographic keys
 keys/private_key.pem
+keys/public_key.pem
+keys/*.pem
 keys/*.key
 
-# PDFs
-*.pdf
 
 # OS files
 .DS_Store
