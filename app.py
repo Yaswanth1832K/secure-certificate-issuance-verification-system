@@ -10,8 +10,14 @@ def create_app():
     app = Flask(__name__)
     
     # Config
-    app.config['SECRET_KEY'] = 'dev-secret-key-change-in-prod'
-    app.config['SQLALCHEMY_DATABASE_URI'] = 'sqlite:///secure_cert.db'
+    app.config['SECRET_KEY'] = os.environ.get('SECRET_KEY', 'dev-secret-key-change-in-prod')
+    
+    # Handle Render's DATABASE_URL (often postgres:// but needs postgresql://)
+    db_url = os.environ.get('DATABASE_URL', 'sqlite:///secure_cert.db')
+    if db_url.startswith("postgres://"):
+        db_url = db_url.replace("postgres://", "postgresql://", 1)
+    app.config['SQLALCHEMY_DATABASE_URI'] = db_url
+    
     app.config['SQLALCHEMY_TRACK_MODIFICATIONS'] = False
 
     # Init extensions

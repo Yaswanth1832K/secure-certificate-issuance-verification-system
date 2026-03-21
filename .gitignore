@@ -5,14 +5,15 @@ keys/
 
 # Python
 __pycache__/
-*.pyc
-
-# Virtual env
+*.py[cod]
+*$py.class
 venv/
-
-# Env vars
 .env
 
-# DB
-*.db
+# Flask/SQLAlchemy
 instance/
+*.db
+
+# Vercel/Render
+.vercel/
+.render/
